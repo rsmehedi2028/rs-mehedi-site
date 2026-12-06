@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace YOUR-SITE.netlify.app with your real public site address after deployment.
+Sitemap: https://YOUR-SITE.netlify.app/sitemap.xml

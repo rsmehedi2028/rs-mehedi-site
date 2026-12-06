@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rs Mehedi | বাংলা AI সহকারী – চ্যাট, ওষুধ, কৃষি ও স্বাস্থ্য</title>
+<meta name="description" content="Rs Mehedi: বাংলায় এআই সহকারী। ওষুধের ছবি তুলে নাম, ব্যবহার ও আনুমানিক দাম জানুন। কোন জমিতে কী সার, কোন সবজিতে কী লাগে, স্বাস্থ্য সমস্যার তথ্য ও এআই ছবি।">
+<meta name="keywords" content="Rs Mehedi, বাংলা এআই, ওষুধের দাম, ওষুধ চেনার অ্যাপ, কৃষি পরামর্শ, সবজির সার, স্বাস্থ্য পরামর্শ, AI Bangla">
+<meta name="theme-color" content="#0f9d78">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png">
+
+<meta property="og:title" content="Rs Mehedi – এআই ওষুধ, স্বাস্থ্য ও কৃষি সহকারী">
+<meta property="og:description" content="ওষুধের ছবি দিয়ে দাম ও ব্যবহার, কৃষি পরামর্শ, স্বাস্থ্য তথ্য – সব বাংলায়।">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Rs Mehedi","applicationCategory":"HealthApplication","operatingSystem":"Any","inLanguage":"bn","offers":{"@type":"Offer","price":"0","priceCurrency":"BDT"}}</script>
+<style>
+:root{--bg:#f2f7f5;--card:#fff;--text:#12231f;--mut:#5d716b;--p:#0f9d78;--p2:#0b6bcb;--bub:#e4f3ee;--bd:#d6e6e0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1715;--card:#14231f;--text:#e8f5f1;--mut:#8fa8a1;--bub:#1b3029;--bd:#233a33}}
+:root[data-theme="dark"]{--bg:#0d1715;--card:#14231f;--text:#e8f5f1;--mut:#8fa8a1;--bub:#1b3029;--bd:#233a33}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font-family:"Hind Siliguri","Noto Sans Bengali","Kalpurush",system-ui,sans-serif;display:flex;flex-direction:column;height:100%}
+header{display:flex;align-items:center;gap:10px;padding:12px 14px;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.logo{width:42px;height:42px;border-radius:12px;background:#fff;color:var(--p2);display:grid;place-items:center;font-weight:800;font-size:1rem}
+header h1{font-size:1.25rem;margin:0;flex:1;line-height:1.2;letter-spacing:.3px}
+header small{display:block;font-weight:400;opacity:.9;font-size:.72rem}
+.hb{background:rgba(255,255,255,.22);color:#fff;border:0;border-radius:10px;padding:8px 10px;font:inherit;cursor:pointer}
+.hb:hover{background:rgba(255,255,255,.35)}
+.tabs{display:flex;gap:6px;padding:8px 10px;background:var(--card);border-bottom:1px solid var(--bd);overflow-x:auto}
+.tab{flex:0 0 auto;padding:9px 13px;border:1px solid var(--bd);background:transparent;color:var(--text);border-radius:20px;font:inherit;font-size:.9rem;cursor:pointer;white-space:nowrap}
+.tab.on{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border-color:transparent}
+main{flex:1;overflow-y:auto;padding:14px 12px}
+.wrap{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.hero{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border-radius:18px;padding:16px}
+.hero h2{margin:0 0 4px;font-size:1.1rem}.hero p{margin:0;opacity:.95;font-size:.92rem;line-height:1.5}
+.msg{max-width:90%;padding:10px 14px;border-radius:16px;line-height:1.65;white-space:pre-wrap;word-break:break-word}
+.me{align-self:flex-end;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border-bottom-right-radius:4px}
+.ai{align-self:flex-start;background:var(--card);border:1px solid var(--bd);border-bottom-left-radius:4px}
+.ai .who{display:block;font-size:.72rem;font-weight:700;color:var(--p);margin-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--text);padding:8px 12px;border-radius:20px;font:inherit;font-size:.88rem;cursor:pointer}
+.chip:hover{border-color:var(--p)}
+.imgcard{align-self:flex-start;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:10px;max-width:100%}
+.imgcard img{width:100%;max-width:440px;border-radius:10px;display:block;background:var(--bub)}
+.sm{border:1px solid var(--bd);background:var(--bub);color:var(--text);border-radius:10px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer;margin-top:8px}
+.thumb{max-width:200px;max-height:200px;border-radius:10px;display:block;margin-bottom:6px}
+footer{background:var(--card);border-top:1px solid var(--bd);padding:8px 12px}
+#prev{max-width:780px;margin:0 auto 6px;display:none;align-items:center;gap:8px}
+#prev img{height:48px;border-radius:8px}
+.row{max-width:780px;margin:0 auto;display:flex;gap:8px;align-items:flex-end}
+textarea{flex:1;resize:none;max-height:120px;border:1px solid var(--bd);background:var(--bg);color:var(--text);border-radius:14px;padding:11px 14px;font:inherit}
+textarea:focus{outline:2px solid var(--p);border-color:transparent}
+.rb{width:46px;height:46px;flex:0 0 46px;border:1px solid var(--bd);border-radius:50%;background:var(--bg);font-size:1.1rem;cursor:pointer}
+.rb.on{background:#e5484d;color:#fff}
+.send{width:46px;height:46px;flex:0 0 46px;border:0;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;font-size:1.2rem;cursor:pointer}
+.send:disabled{opacity:.5}
+.note{color:var(--mut);font-size:.72rem;text-align:center;margin-top:6px;line-height:1.4}
+.dots span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--mut);animation:b 1s infinite}
+.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-6px)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">RM</div>
+  <h1>Rs Mehedi<small>এআই ওষুধ · স্বাস্থ্য · কৃষি সহকারী</small></h1>
+  <button class="hb" id="install" style="display:none">⬇ ইনস্টল</button>
+  <button class="hb" id="share">🔗 শেয়ার</button>
+  <button class="hb" id="theme" aria-label="থিম">🌓</button>
+  <button class="hb" id="clear" aria-label="নতুন">🗑</button>
+</header>
+<div class="tabs" id="tabs"></div>
+<main id="main"><div class="wrap" id="log"></div></main>
+<footer>
+  <div id="prev"><img id="pimg" alt=""><button class="sm" id="prm" style="margin:0">✕ সরান</button></div>
+  <div class="row">
+    <button class="rb" id="cam" aria-label="ছবি তুলুন" style="display:none">📷</button>
+    <button class="rb" id="mic" aria-label="কথা বলুন" style="display:none">🎤</button>
+    <textarea id="inp" rows="1"></textarea>
+    <button class="send" id="send" aria-label="পাঠান">➤</button>
+  </div>
+  <input type="file" id="file" accept="image/*" hidden>
+  <div class="note" id="note">⚠ এটি এআই-এর সাধারণ তথ্য, ডাক্তার বা কৃষি কর্মকর্তার বিকল্প নয়। দাম আনুমানিক। · © Rs Mehedi</div>
+</footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var log=$('log'),main=$('main'),inp=$('inp'),sendB=$('send'),file=$('file');
+var sample=null,dl=null,dict=null,imgOK=false,ctl=null,busy=false,mode='chat',photo=null,hist={};
+var BASE="তুমি 'Rs Mehedi' ওয়েবসাইটের এআই সহকারী। ব্যবহারকারীর ভাষায় (মূলত বাংলায়) বিস্তারিত, ধাপে ধাপে, সহজ ভাষায় উত্তর দাও। দাম বাংলাদেশি টাকায় (৳) আনুমানিক দাও এবং বলো দাম বাজার ও কোম্পানিভেদে বদলায়। ";
+var M={
+chat:{t:"💬 চ্যাট",ph:"যেকোনো প্রশ্ন লিখুন…",cam:0,
+ sys:BASE+"যেকোনো বিষয়ে সাহায্য করো: পড়াশোনা, লেখালেখি, প্রোগ্রামিং, ভ্রমণ, রান্না ইত্যাদি।",
+ w:"আমি Rs Mehedi-র এআই। যেকোনো প্রশ্ন করুন, বিস্তারিত উত্তর পাবেন।",
+ c:["একটি মজার গল্প বলো","আমাকে ভালো একটি ইমেইল লিখে দাও","ইংরেজি শেখার সহজ উপায় কী?"]},
+med:{t:"💊 ওষুধ",ph:"ওষুধের নাম লিখুন বা ছবি তুলে দিন…",cam:1,
+ sys:BASE+"তুমি ওষুধ বিশেষজ্ঞ সহকারী। ওষুধের ছবি বা নাম থেকে বলো: ১) ওষুধের নাম ও জেনেরিক নাম ২) কী রোগে ব্যবহার হয় ৩) সাধারণ মাত্রা ও খাওয়ার নিয়ম ৪) পার্শ্বপ্রতিক্রিয়া ও সতর্কতা (গর্ভবতী, শিশু, অন্য ওষুধ) ৫) বাংলাদেশে আনুমানিক দাম (প্রতি পিস/স্ট্রিপ) ৬) একই জেনেরিকের সস্তা বিকল্প। ছবি অস্পষ্ট হলে সৎভাবে বলো। শেষে সবসময় লেখো: ডাক্তারের পরামর্শ ছাড়া ওষুধ খাবেন না।",
+ w:"ওষুধের ছবি তুলুন (📷) বা নাম লিখুন। আমি ব্যবহার, নিয়ম, সতর্কতা ও আনুমানিক দাম বলে দেব।",
+ c:["Napa Extra এর দাম ও ব্যবহার","Seclo 20 কী কাজে লাগে?","প্যারাসিটামল কত ঘণ্টা পরপর খাওয়া যায়?"]},
+agri:{t:"🌾 কৃষি",ph:"ফসল/জমির সমস্যা লিখুন বা পাতার ছবি দিন…",cam:1,
+ sys:BASE+"তুমি বাংলাদেশের অভিজ্ঞ কৃষি পরামর্শদাতা। কোন মাটিতে কোন ফসল ভালো, কোন সবজিতে কী সার (ইউরিয়া, টিএসপি, এমওপি, জৈব সার) কত পরিমাণ ও কখন, বীজ বপনের সময়, সেচ, রোগ-পোকা চিহ্নিত করা ও দমনের উপায় ধাপে ধাপে বলো। ছবি দিলে রোগ/পোকা শনাক্ত করার চেষ্টা করো। সারের মাত্রা শতক বা বিঘা প্রতি দাও এবং স্থানীয় কৃষি অফিসে মাটি পরীক্ষার পরামর্শ দাও।",
+ w:"কোন জমিতে কী ফলাবেন, কোন সবজিতে কী সার লাগবে, বা ফসলের রোগের ছবি দিন — সব বলে দেব।",
+ c:["বেগুনে কী কী সার লাগে?","দোআঁশ মাটিতে কোন সবজি ভালো হয়?","টমেটো গাছের পাতা কুঁকড়ে যাচ্ছে, কেন?"]},
+health:{t:"🩺 স্বাস্থ্য",ph:"আপনার সমস্যা বা উপসর্গ লিখুন…",cam:1,
+ sys:BASE+"তুমি স্বাস্থ্য-তথ্য সহকারী (ডাক্তার নও)। উপসর্গ শুনে সম্ভাব্য কারণ, ঘরোয়া যত্ন, কী কী খাবার/অভ্যাস সাহায্য করে, কোন লক্ষণে অবিলম্বে ডাক্তার/হাসপাতালে যেতে হবে, এবং কোন ধরনের বিশেষজ্ঞ দেখাতে হবে তা বলো। নিশ্চিত রোগনির্ণয় দেবে না। জরুরি লক্ষণ (বুকে ব্যথা, শ্বাসকষ্ট, অজ্ঞান, তীব্র রক্তপাত) থাকলে সঙ্গে সঙ্গে হাসপাতালে যেতে বা ৯৯৯-এ কল করতে বলো। রিপোর্ট বা ত্বকের ছবি দিলে বোঝাও।",
+ w:"আপনার শারীরিক সমস্যা লিখুন বা রিপোর্ট/ছবি দিন। আমি সম্ভাব্য কারণ ও করণীয় বলব।",
+ c:["ঘন ঘন মাথাব্যথা হলে কী করব?","ডায়াবেটিস রোগীর খাবার তালিকা","জ্বর ও গলাব্যথায় কী করব?"]},
+img:{t:"🎨 ছবি বানান",ph:"কী ছবি চান? যেমন: নদীর ধারে সূর্যাস্ত",cam:0,
+ sys:"You are an SVG artist. Reply with ONLY one complete <svg> element (viewBox=\"0 0 800 600\", xmlns included), no markdown, no explanation. Make a beautiful, colorful, detailed illustration using gradients, shapes and paths. No scripts, no external images.",
+ w:"কী ছবি চান লিখুন, আমি এঁকে দেব এবং ডাউনলোডও করতে পারবেন।",
+ c:["নদীর ধারে সূর্যাস্ত","মহাকাশে রকেট","বাংলার গ্রামের নৌকা"]}
+};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function sc(){main.scrollTop=main.scrollHeight}
+function ai(txt){var d=el('div','msg ai');d.appendChild(el('span','who','Rs Mehedi'));var s=el('span','',txt||'');d.appendChild(s);d._s=s;return d}
+
+function welcome(){
+  log.innerHTML='';hist[mode]=[];clearPhoto();
+  var m=M[mode],h=el('div','hero');
+  h.appendChild(el('h2','','স্বাগতম — Rs Mehedi 👋'));h.appendChild(el('p','',m.w));
+  log.appendChild(h);
+  var c=el('div','chips');
+  m.c.forEach(function(t){var b=el('button','chip',t);b.onclick=function(){inp.value=t;go()};c.appendChild(b)});
+  log.appendChild(c);
+}
+function setMode(k){
+  mode=k;inp.placeholder=M[k].ph;
+  Array.prototype.forEach.call($('tabs').children,function(b){b.classList.toggle('on',b.dataset.k===k)});
+  $('cam').style.display=(M[k].cam&&imgOK)?'block':'none';
+  welcome();
+}
+Object.keys(M).forEach(function(k){var b=el('button','tab',M[k].t);b.dataset.k=k;b.onclick=function(){if(!busy)setMode(k)};$('tabs').appendChild(b)});
+
+$('clear').onclick=function(){if(ctl)ctl.abort();busy=false;sendB.disabled=false;welcome()};
+$('theme').onclick=function(){var r=document.documentElement;var d=getComputedStyle(r).getPropertyValue('--bg').trim()==='#0d1715';r.setAttribute('data-theme',d?'light':'dark')};
+$('share').onclick=async function(){
+  var u=location.href,t='Rs Mehedi – এআই ওষুধ, স্বাস্থ্য ও কৃষি সহকারী';
+  try{if(navigator.share){await navigator.share({title:t,text:t,url:u});return}}catch(e){}
+  try{await navigator.clipboard.writeText(t+' '+u);$('share').textContent='✔ কপি হয়েছে'}catch(e){$('share').textContent='লিংক কপি করুন'}
+  setTimeout(function(){$('share').textContent='🔗 শেয়ার'},2000);
+};
+inp.addEventListener('input',function(){inp.style.height='auto';inp.style.height=Math.min(inp.scrollHeight,120)+'px'});
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();go()}});
+sendB.onclick=go;
+
+$('cam').onclick=function(){file.click()};
+file.onchange=function(){
+  var f=file.files[0];file.value='';if(!f)return;
+  var u=URL.createObjectURL(f),im=new Image();
+  im.onload=function(){
+    var s=Math.min(1,1280/Math.max(im.width,im.height)),c=document.createElement('canvas');
+    c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);
+    c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+    c.toBlob(function(b){photo=b;$('pimg').src=URL.createObjectURL(b);$('prev').style.display='flex'},'image/jpeg',.85);
+    URL.revokeObjectURL(u);
+  };
+  im.src=u;
+};
+function clearPhoto(){photo=null;$('prev').style.display='none'}
+$('prm').onclick=clearPhoto;
+
+function cleanSvg(t){
+  var m=t.match(/<svg[\s\S]*<\/svg>/i);if(!m)return null;
+  var s=m[0].replace(/<script[\s\S]*?<\/script>/gi,'').replace(/\son\w+="[^"]*"/gi,'');
+  if(!/xmlns=/.test(s))s=s.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"');
+  return s;
+}
+function showSvg(svg,q){
+  var c=el('div','imgcard'),im=document.createElement('img');
+  im.alt=q;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);c.appendChild(im);
+  var b=el('button','sm','⬇ ছবি ডাউনলোড');
+  b.onclick=function(){if(!dl){b.textContent='এখানে ডাউনলোড চালু নেই';return}
+    dl.save({filename:'rs-mehedi-image.svg',data:new Blob([svg],{type:'image/svg+xml'})}).catch(function(){})};
+  c.appendChild(b);log.appendChild(c);
+}
+function errMsg(e){
+  if(e&&e.code==='not_granted')return "অনুমতি দেওয়া হয়নি। এআই ব্যবহারের জন্য অনুমতি দিন।";
+  if(e&&e.code==='rate_limited')return "অনেক অনুরোধ হয়ে গেছে, একটু পরে আবার চেষ্টা করুন।";
+  if(e&&e.code==='not_configured')return "ওয়েবসাইটের AI API Key এখনো সেট করা হয়নি। মালিককে Netlify-এর Environment variables-এ ANTHROPIC_API_KEY যোগ করতে হবে।";
+  if(e&&e.code==='provider_error')return "AI সার্ভারে সমস্যা হয়েছে: "+(e.message||"API অনুরোধ ব্যর্থ")+". API Key, বিলিং ও Model সেটিং পরীক্ষা করুন।";
+  return "দুঃখিত, সংযোগে সমস্যা হয়েছে। ইন্টারনেট পরীক্ষা করে আবার চেষ্টা করুন।";
+}
+async function go(){
+  var q=inp.value.trim();if(busy||(!q&&!photo))return;
+  if(!sample){log.appendChild(ai('এআই সংযোগ পাওয়া যায়নি। পেজটি Claude অ্যাপ/ওয়েবে খুলুন।'));return}
+  var ch=log.querySelector('.chips');if(ch)ch.remove();
+  busy=true;sendB.disabled=true;inp.value='';inp.style.height='auto';
+  var me=el('div','msg me');
+  var usePhoto=photo&&imgOK&&M[mode].cam?photo:null;
+  if(usePhoto){var t=document.createElement('img');t.className='thumb';t.src=$('pimg').src;me.appendChild(t)}
+  me.appendChild(el('span','',q||'এই ছবিটি দেখে বলুন'));log.appendChild(me);
+  clearPhoto();
+  var out=ai('');var d=el('span','dots');d.innerHTML='<span></span><span></span><span></span>';out._s.appendChild(d);log.appendChild(out);sc();
+  ctl=new AbortController();
+  var m=M[mode],H=hist[mode]=hist[mode]||[];
+  try{
+    if(mode==='img'){
+      out._s.textContent='🎨 ছবি আঁকছি, একটু অপেক্ষা করুন…';
+      var r=await sample([{role:'user',content:q}],{cache:false,signal:ctl.signal,system:m.sys,modelTier:'complex'});
+      var svg=cleanSvg(r.text);
+      if(svg){out._s.textContent='এই নিন আপনার ছবি! ✨';showSvg(svg,q)}else out._s.textContent='ছবি তৈরি হয়নি, অন্যভাবে বর্ণনা দিয়ে আবার চেষ্টা করুন।';
+    }else{
+      var text=q||'এই ছবিটি দেখে বিস্তারিত বলুন।';
+      H.push({role:'user',content:text});
+      var msgs=H.slice(-12);
+      var o={cache:false,signal:ctl.signal,system:m.sys,onText:function(x){out._s.textContent=x.text;sc()}};
+      if(usePhoto)o.images=[usePhoto];
+      var r2=await sample(msgs,o);
+      out._s.textContent=r2.text;H.push({role:'assistant',content:r2.text});
+    }
+  }catch(e){if(!(e&&e.name==='AbortError'))out._s.textContent=errMsg(e)}
+  busy=false;sendB.disabled=false;sc();
+}
+setMode('chat');
+function b64(b){return new Promise(function(r){var f=new FileReader();f.onload=function(){r(String(f.result).split(',')[1])};f.readAsDataURL(b)})}
+sample=async function(input,o){
+  o=o||{};
+  var msgs=typeof input==='string'?[{role:'user',content:input}]:input;
+  var imgs=[];if(o.images){for(var k=0;k<o.images.length;k++)imgs.push(await b64(o.images[k]))}
+  var big=String(o.system||'').indexOf('SVG artist')>-1;
+  var res=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},signal:o.signal,body:JSON.stringify({system:o.system||"",messages:msgs,images:imgs,max_tokens:big?4000:1800})});
+  var j=await res.json().catch(function(){return {}});
+  if(!res.ok){var e=new Error(j.error||'error');e.code=res.status===429?'rate_limited':(j.code||'api_error');e.message=j.error||'';throw e}
+  if(o.onText)o.onText({text:j.text});
+  return {text:j.text};
+};
+imgOK=true;
+dl={save:async function(x){var a=document.createElement('a');a.href=URL.createObjectURL(x.data);a.download=x.filename;document.body.appendChild(a);a.click();a.remove()}};
+$('cam').style.display=M[mode].cam?'block':'none';
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+if(SR){var mic=$('mic'),rec=new SR(),on=false;rec.lang='bn-BD';rec.interimResults=false;mic.style.display='block';
+  rec.onresult=function(e){inp.value=(inp.value+' '+e.results[0][0].transcript).trim()};
+  rec.onend=function(){on=false;mic.classList.remove('on')};
+  mic.onclick=function(){if(on){rec.stop();return}try{rec.start();on=true;mic.classList.add('on')}catch(e){}}}
+var dp=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;$('install').style.display='inline-block'});
+$('install').onclick=async function(){if(!dp)return;dp.prompt();await dp.userChoice;dp=null;$('install').style.display='none'};
+window.addEventListener('appinstalled',function(){$('install').style.display='none'});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(function(){});
+})();
+</script>
+</body>
+</html>
